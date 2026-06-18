@@ -1,0 +1,12 @@
+*
+!.settings/*
+!.*
+!*.c
+!*.cs
+!*.cpp
+!*.h
+!.gitignore
+!*.pdf
+.vs
+RFI_AutoLogger/bin
+RFI_AutoLogger/obj
